@@ -1,6 +1,19 @@
 // import './App.css'
 import './style.css'
 import './mediaqueries.css'
+import './script.js'
+
+import profilePic from './assets/profile-pic.png';
+import aboutPic from './assets/about-pic.png';
+import experienceIcon from './assets/experience.png';
+import educationIcon from './assets/education.png';
+import arrowIcon from './assets/arrow.png';
+import linkedinIcon from './assets/linkedin.png';
+import githubIcon from './assets/github.png';
+import emailIcon from './assets/email.png';
+import project1 from './assets/project-1.png';
+import project2 from './assets/project-2.png';
+import project3 from './assets/project-3.png';
 function App() {
 
   return (
@@ -34,7 +47,7 @@ function App() {
     </nav>
     <section id="profile">
       <div class="section__pic-container">
-        <img src="./src/assets/profile-pic.png" alt="Bhavik Prajapati profile picture" />
+        <img src={profilePic} alt="Bhavik Prajapati profile picture" />
       </div>
       <div class="section__text">
         <p class="section__text__p1">Hello, I'm</p>
@@ -43,7 +56,7 @@ function App() {
         <div class="btn-container">
           <button
             class="btn btn-color-2"
-            onclick="window.open('./src/assets/resume-example.pdf')"
+            onclick="window.open('./assets/resume-example.pdf')"
           >
             Download CV
           </button>
@@ -53,13 +66,13 @@ function App() {
         </div>
         <div id="socials-container">
           <img
-            src="./src/assets/linkedin.png"
+            src={linkedinIcon}
             alt="My LinkedIn profile"
             class="icon"
             onclick="location.href='https://linkedin.com/'"
           />
           <img
-            src="./src/assets/github.png"
+            src={githubIcon}
             alt="My Github profile"
             class="icon"
             onclick="location.href='https://github.com/'"
@@ -73,7 +86,7 @@ function App() {
       <div class="section-container">
         <div class="section__pic-container">
           <img
-            src="./src/assets/about-pic.png"
+            src={aboutPic}
             alt="Profile picture"
             class="about-pic"
           />
@@ -82,7 +95,7 @@ function App() {
           <div class="about-containers">
             <div class="details-container">
               <img
-                src="./src/assets/experience.png"
+                src={experienceIcon}
                 alt="Experience icon"
                 class="icon"
               />
@@ -91,7 +104,7 @@ function App() {
             </div>
             <div class="details-container">
               <img
-                src="./src/assets/education.png"
+                src={educationIcon}
                 alt="Education icon"
                 class="icon"
               />
@@ -112,7 +125,7 @@ function App() {
         </div>
       </div>
       <img
-        src="./src/assets/arrow.png"
+        src={arrowIcon}
         alt="Arrow icon"
         class="icon arrow"
         onclick="location.href='./#experience'"
@@ -128,7 +141,7 @@ function App() {
             <div class="article-container">
               <article>
                 <img
-                  src="./src/assets/checkmark.png"
+                  src={experienceIcon}
                   alt="Experience icon"
                   class="icon"
                 />
@@ -139,7 +152,7 @@ function App() {
               </article>
               <article>
                 <img
-                  src="./src/assets/checkmark.png"
+                  src={experienceIcon}
                   alt="Experience icon"
                   class="icon"
                 />
@@ -150,7 +163,7 @@ function App() {
               </article>
               <article>
                 <img
-                  src="./src/assets/checkmark.png"
+                  src={experienceIcon}
                   alt="Experience icon"
                   class="icon"
                 />
@@ -161,7 +174,7 @@ function App() {
               </article>
               <article>
                 <img
-                  src="./src/assets/checkmark.png"
+                  src={experienceIcon}
                   alt="Experience icon"
                   class="icon"
                 />
@@ -172,7 +185,7 @@ function App() {
               </article>
               <article>
                 <img
-                  src="./src/assets/checkmark.png"
+                  src={experienceIcon}
                   alt="Experience icon"
                   class="icon"
                 />
@@ -183,7 +196,7 @@ function App() {
               </article>
               <article>
                 <img
-                  src="./src/assets/checkmark.png"
+                  src={experienceIcon}
                   alt="Experience icon"
                   class="icon"
                 />
@@ -199,7 +212,7 @@ function App() {
             <div class="article-container">
               <article>
                 <img
-                  src="./src/assets/checkmark.png"
+                  src={experienceIcon}
                   alt="Experience icon"
                   class="icon"
                 />
@@ -210,7 +223,7 @@ function App() {
               </article>
               <article>
                 <img
-                  src="./src/assets/checkmark.png"
+                  src={experienceIcon}
                   alt="Experience icon"
                   class="icon"
                 />
@@ -221,7 +234,7 @@ function App() {
               </article>
               <article>
                 <img
-                  src="./src/assets/checkmark.png"
+                  src={experienceIcon}
                   alt="Experience icon"
                   class="icon"
                 />
@@ -232,7 +245,7 @@ function App() {
               </article>
               <article>
                 <img
-                  src="./src/assets/checkmark.png"
+                  src={experienceIcon}
                   alt="Experience icon"
                   class="icon"
                 />
@@ -246,7 +259,7 @@ function App() {
         </div>
       </div>
       <img
-        src="./src/assets/arrow.png"
+        src={arrowIcon}
         alt="Arrow icon"
         class="icon arrow"
         onclick="location.href='./#projects'"
@@ -260,7 +273,7 @@ function App() {
           <div class="details-container color-container">
             <div class="article-container">
               <img
-                src="./src/assets/project-1.png"
+                src={project1}
                 alt="Project 1"
                 class="project-img"
               />
@@ -284,7 +297,7 @@ function App() {
           <div class="details-container color-container">
             <div class="article-container">
               <img
-                src="./src/assets/project-2.png"
+                src={project2}
                 alt="Project 2"
                 class="project-img"
               />
@@ -308,7 +321,7 @@ function App() {
           <div class="details-container color-container">
             <div class="article-container">
               <img
-                src="./src/assets/project-3.png"
+                src={project3}
                 alt="Project 3"
                 class="project-img"
               />
@@ -332,7 +345,7 @@ function App() {
         </div>
       </div>
       <img
-        src="./src/assets/arrow.png"
+        src={arrowIcon}
         alt="Arrow icon"
         class="icon arrow"
         onclick="location.href='./#contact'"
@@ -344,7 +357,7 @@ function App() {
       <div class="contact-info-upper-container">
         <div class="contact-info-container">
           <img
-            src="./src/assets/email.png"
+            src={emailIcon}
             alt="Email icon"
             class="icon contact-icon email-icon"
           />
@@ -352,7 +365,7 @@ function App() {
         </div>
         <div class="contact-info-container">
           <img
-            src="./src/assets/linkedin.png"
+            src={linkedinIcon}
             alt="LinkedIn icon"
             class="icon contact-icon"
           />
